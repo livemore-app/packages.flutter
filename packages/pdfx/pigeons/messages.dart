@@ -2,8 +2,8 @@ import 'package:pigeon/pigeon.dart';
 
 @ConfigurePigeon(PigeonOptions(
   dartOut: 'lib/src/renderer/io/pigeon.dart',
-  objcHeaderOut: './ios/Classes/messages.h',
-  objcSourceOut: './ios/Classes/messages.m',
+  objcHeaderOut: './darwin/pdfx/Sources/pdfx_pigeon/include/pdfx_pigeon/messages.h',
+  objcSourceOut: './darwin/pdfx/Sources/pdfx_pigeon/messages.m',
   javaOut: './android/src/main/java/dev/flutter/pigeon/Pigeon.java',
   javaOptions: JavaOptions(
     package: 'dev.flutter.pigeon',
